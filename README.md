@@ -104,9 +104,9 @@ $env:DJANGO_DEBUG="False"; python manage.py runserver --insecure
 ```bash
 python manage.py test
 ```
-São mais de 160 testes automatizados com o test client do Django: cadastro, login, rotas protegidas,
-permissões por tipo de usuário, formulários, uploads, CRUDs, revisão de planos, treino sugerido,
-perfil público, notificação ao especialista e o comando `popular_banco`.
+São 41 testes automatizados, um arquivo `tests.py` por app, com o test client do Django: cadastro e
+confirmação de e-mail, login, rotas protegidas por tipo de usuário, perfil, verificação do especialista,
+medições, treinos, plano alimentar e os testes de valor limite das regras com números (seção 12.4 do PDS).
 
 ---
 
